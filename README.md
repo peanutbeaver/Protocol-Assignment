@@ -1,18 +1,19 @@
 # Protocol-Assignment
 Telecommunication Networks Cource Assignment | Protocol. 
 
-Task1
+# Task1
 
-Read the binary files received in the parameter and print the contents of the first record to the standard output! (the return value of the unpack)
+# Read the binary files received in the parameter and print the contents of the first record to the standard output! (the return value of the unpack)
 - Parameter1 structure: integer, float, bool
 - Parameter2 structure: bool, char, 9 length string
 - Parameter3 structure: 9 length string, float, integer
 - Parameter4 structure: bool, integer, char
 
-- 
-Task2
+  
+# Task2
 
-Write the following value to stdout (print) in binary format (the return value of the pack)! The length of the string is indicated by the number behind the text!
+# Write the following value to stdout (print) in binary format (the return value of the pack)! The length of the string is indicated by the number behind the text!
+
 Struct parameter to use: f, i, c, ?, Xs (where X is the length of the string, eg: 3s)
 - "elso"(11), 89, True
 - 92.5, False, 'X'
